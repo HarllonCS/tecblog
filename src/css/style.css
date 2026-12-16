@@ -113,3 +113,11 @@ main > aside {
     font-size: .8em;
     padding: 5px;
 }
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ccc;
+    font-weight: bold;
+}
