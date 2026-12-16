@@ -1,0 +1,123 @@
+/* set up margin and padding of all elements to 0 */
+* { margin: 0; padding: 0; }
+
+/* all links */
+a:link, a:visited {
+    display: inline-block;
+    color: #f7b600;
+    margin-top: 8px;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+body {
+    font-size: 1em;
+    font-family: 'Trebuchet MS', Helvetica, sans-serif;
+    background-color: #e6e6e6;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #f7b600;
+    padding: 15px;
+    text-align: center;
+}
+/* logo and header menu */
+#logo,
+header > nav {
+    padding: 10px;
+}
+/* header title */
+#logo span {
+    color: white;
+}
+#logo a {
+    color: #4e4e4e;
+    font-size: 1.4em;
+    text-decoration: none;
+}
+/* header menu links */
+header > nav > a:link,
+header > nav > a:visited {
+    color: #fff;
+    padding: 8px 12px;
+    margin-top: 0;
+    text-decoration: none;
+}
+header > nav > a:hover {
+    color: #f7b600;
+    background-color: #fff;
+}
+
+/* ================= MAIN CONTENT ================= */
+main {
+    width: 920px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 20px;
+}
+/* posting area */
+main > section {
+    width: 660px;
+}
+
+/* ==== POSTS ==== */
+.post {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: white;
+}
+/* posts title */
+.post h2 {
+    color: #f7b600;
+}
+/* posts date */
+.post > span {
+    display: block;
+    font-size: .8em;
+    border-bottom: 1px solid #f4f4f4;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+/* posts image */
+.post > img {
+    width: 620px;
+}
+/* posts texts */
+.post > p {
+    line-height: 1.4em;
+}
+
+/* ==== ASIDE CONTENT ==== */
+main > aside {
+    width: 240px;
+}
+
+.lateral-content {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.lateral-content > h3 {
+    color: #565656;
+    background-color: #ccc;
+    padding: 5px;
+}
+
+.lateral-content > div {
+    font-size: .8em;
+    padding: 5px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ccc;
+    font-weight: bold;
+}
