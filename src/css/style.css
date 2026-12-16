@@ -94,6 +94,22 @@ main > section {
 
 /* ==== ASIDE CONTENT ==== */
 main > aside {
-    border: 1px solid red;
     width: 240px;
+}
+
+.lateral-content {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.lateral-content > h3 {
+    color: #565656;
+    background-color: #ccc;
+    padding: 5px;
+}
+
+.lateral-content > div {
+    font-size: .8em;
+    padding: 5px;
 }
