@@ -2,8 +2,14 @@
 * { margin: 0; padding: 0; }
 
 /* all links */
-a {
+a:link, a:visited {
+    display: inline-block;
+    color: #f7b600;
+    margin-top: 8px;
     text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
 }
 
 body {
@@ -24,20 +30,23 @@ header > nav {
     padding: 10px;
 }
 /* header title */
-header span {
+#logo span {
     color: white;
 }
 #logo a {
     color: #4e4e4e;
-    font-size: 2.5em;
+    font-size: 1.4em;
+    text-decoration: none;
 }
 /* header menu links */
-header a:link,
-header a:visited {
+header > nav > a:link,
+header > nav > a:visited {
     color: #fff;
     padding: 8px 12px;
+    margin-top: 0;
+    text-decoration: none;
 }
-header a:hover {
+header > nav > a:hover {
     color: #f7b600;
     background-color: #fff;
 }
@@ -81,15 +90,6 @@ main > section {
 /* posts texts */
 .post > p {
     line-height: 1.4em;
-}
-/* posts links */
-.post a {
-    display: inline-block;
-    color: #f7b600;
-    margin-top: 8px;
-}
-.post a:hover {
-    text-decoration: underline;
 }
 
 /* ==== ASIDE CONTENT ==== */
